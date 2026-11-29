@@ -4,7 +4,7 @@
 %global foreman_min_version 3.17.0
 
 Name: rubygem-%{gem_name}
-Version: 1.4.0
+Version: 1.5.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Foreman OpenBolt integration
 License: GPL-3.0-only
@@ -92,6 +92,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Sun Nov 29 04:15:53 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.5.0-1
+- Update to 1.5.0
+
 * Tue Nov 24 14:02:52 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.4.0-1
 - Update to 1.4.0
 
