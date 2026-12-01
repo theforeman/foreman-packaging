@@ -72,6 +72,7 @@ Requires: rubygem(jwt)
 Requires: (rubygem(xmlrpc) >= 0.2 with rubygem(xmlrpc) < 1.0)
 # end specfile realm_freeipa Requires
 
+Requires:       bsdtar
 Requires:       sudo
 Requires:       curl
 Requires(pre):  shadow-utils
