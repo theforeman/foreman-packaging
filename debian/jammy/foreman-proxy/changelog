@@ -1,3 +1,9 @@
+foreman-proxy (5.2.0-2) stable; urgency=low
+
+  * Add libarchive-tools dependency for bsdtar
+
+ -- Lukas Zapletal <lzap+git@redhat.com>  Tue, 01 Dec 2026 10:30:05 +0100
+
 foreman-proxy (5.2.0-1) stable; urgency=low
 
   * Bump changelog to 5.2.0 to match VERSION
