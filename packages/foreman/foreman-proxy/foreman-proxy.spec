@@ -1,7 +1,7 @@
 %global homedir %{_datadir}/%{name}
 %global confdir config
 
-%global release 1
+%global release 2
 %global prereleasesource develop
 %global prerelease %{?prereleasesource}
 
@@ -72,6 +72,7 @@ Requires: rubygem(jwt)
 Requires: (rubygem(xmlrpc) >= 0.2 with rubygem(xmlrpc) < 1.0)
 # end specfile realm_freeipa Requires
 
+Requires:       bsdtar
 Requires:       sudo
 Requires:       curl
 Requires(pre):  shadow-utils
@@ -239,6 +240,9 @@ exit 0
 
 
 %changelog
+* Tue Dec 08 2026 Lukas Zapletal <lzap+git@redhat.com> - 5.2.0-0.2.develop
+- Add bsdtar as a runtime dependency for ISO extraction
+
 * Tue Nov 10 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.2.0-0.1.develop
 - Bump version to 5.2-develop
 
