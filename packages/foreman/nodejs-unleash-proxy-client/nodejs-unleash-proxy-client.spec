@@ -1,14 +1,14 @@
 %global npm_name unleash-proxy-client
 
 Name: nodejs-unleash-proxy-client
-Version: 3.8.2
+Version: 3.8.3
 Release: 1%{?dist}
 Summary: A browser client that can be used together with Unleash Edge or the Unleash Frontend API
 License: Apache-2.0
 Group: Development/Libraries
 URL: https://github.com/unleash/unleash-js-sdk#readme
 Source0: https://registry.npmjs.org/tiny-emitter/-/tiny-emitter-2.1.0.tgz
-Source1: https://registry.npmjs.org/unleash-proxy-client/-/unleash-proxy-client-3.8.2.tgz
+Source1: https://registry.npmjs.org/unleash-proxy-client/-/unleash-proxy-client-3.8.3.tgz
 Source2: nodejs-unleash-proxy-client-%{version}-package-lock.json
 BuildRequires: npm >= 7
 BuildRequires: nodejs-packaging
@@ -22,7 +22,7 @@ ExclusiveArch: %{nodejs_arches} noarch
 
 Provides: npm(%{npm_name}) = %{version}
 Provides: bundled(npm(tiny-emitter)) = 2.1.0
-Provides: bundled(npm(unleash-proxy-client)) = 3.8.2
+Provides: bundled(npm(unleash-proxy-client)) = 3.8.3
 AutoReq: no
 AutoProv: no
 
@@ -84,6 +84,9 @@ rm -rf %{buildroot} %{npm_cache_dir}
 %doc node_modules/%{npm_name}/README.md
 
 %changelog
+* Wed Dec 02 2026 Foreman Packaging Automation <packaging@theforeman.org> 3.8.3-1
+- Update to 3.8.3
+
 * Thu Aug 06 2026 Foreman Packaging Automation <packaging@theforeman.org> 3.8.2-1
 - Update to 3.8.2
 
