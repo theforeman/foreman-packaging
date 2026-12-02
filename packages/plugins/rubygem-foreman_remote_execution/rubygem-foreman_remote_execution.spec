@@ -4,7 +4,7 @@
 %global foreman_min_version 5.1
 
 Name: rubygem-%{gem_name}
-Version: 18.1.1
+Version: 18.1.2
 Release: 1%{?foremandist}%{?dist}
 Summary: A plugin bringing remote execution to the Foreman, completing the config management functionality with remote management functionality
 License: GPLv3
@@ -131,6 +131,9 @@ install -Dp -m0644 %{buildroot}%{gem_instdir}/extra/cockpit/settings.yml.example
 %{foreman_plugin_log}
 
 %changelog
+* Wed Dec 02 2026 Adam Ruzicka <aruzicka@redhat.com> - 18.1.2-1
+- Update to 18.1.2
+
 * Sun Nov 15 04:15:25 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 18.1.1-1
 - Update to 18.1.1
 
