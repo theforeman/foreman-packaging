@@ -1,2 +1,0 @@
-bundler.d/monitoring.rb usr/share/foreman-proxy/bundler.d
-settings.d/* etc/foreman-proxy/settings.d
