@@ -1,3 +1,9 @@
+puppet-agent-oauth (0.5.10-1) stable; urgency=low
+
+  * Update puppet-agent-oauth to 0.5.10
+
+ -- Evan Challias <evan.challias@tonguechaude.fr>  Sun, 06 Dec 2026 15:41:03 +0100
+
 puppet-agent-oauth (0.5.5-2) stable; urgency=low
 
   * Add support for OpenVox agent
