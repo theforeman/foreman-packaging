@@ -2,8 +2,8 @@
 %global gem_name terser
 
 Name: rubygem-%{gem_name}
-Version: 1.2.8
-Release: 2%{?dist}
+Version: 1.2.9
+Release: 1%{?dist}
 Summary: Ruby wrapper for Terser JavaScript compressor
 License: MIT
 URL: https://github.com/ahorek/terser-ruby
@@ -68,6 +68,9 @@ cp -a .%{gem_dir}/* \
 %exclude %{gem_instdir}/terser.gemspec
 
 %changelog
+* Sun Dec  6 04:15:08 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.2.9-1
+- Update to 1.2.9
+
 * Mon Jul 27 2026 Zach Huntington-Meath <zhunting@redhat.com> - 1.2.8-2
 - rebuilt
 
