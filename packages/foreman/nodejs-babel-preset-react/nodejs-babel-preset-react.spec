@@ -1,34 +1,34 @@
 %global npm_name @babel/preset-react
 
 Name: nodejs-babel-preset-react
-Version: 7.29.7
+Version: 7.29.17
 Release: 1%{?dist}
 Summary: Babel preset for all React plugins
 License: MIT
 Group: Development/Libraries
 URL: https://babel.dev/docs/en/next/babel-preset-react
-Source0: https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.7.tgz
-Source1: https://registry.npmjs.org/@babel/generator/-/generator-7.29.8.tgz
-Source2: https://registry.npmjs.org/@babel/helper-annotate-as-pure/-/helper-annotate-as-pure-7.29.7.tgz
-Source3: https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.29.7.tgz
-Source4: https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.29.7.tgz
-Source5: https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.7.tgz
-Source6: https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.7.tgz
-Source7: https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.7.tgz
-Source8: https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.7.tgz
-Source9: https://registry.npmjs.org/@babel/parser/-/parser-7.29.8.tgz
-Source10: https://registry.npmjs.org/@babel/plugin-syntax-jsx/-/plugin-syntax-jsx-7.29.7.tgz
-Source11: https://registry.npmjs.org/@babel/plugin-transform-react-display-name/-/plugin-transform-react-display-name-7.29.7.tgz
-Source12: https://registry.npmjs.org/@babel/plugin-transform-react-jsx/-/plugin-transform-react-jsx-7.29.7.tgz
-Source13: https://registry.npmjs.org/@babel/plugin-transform-react-jsx-development/-/plugin-transform-react-jsx-development-7.29.7.tgz
-Source14: https://registry.npmjs.org/@babel/plugin-transform-react-pure-annotations/-/plugin-transform-react-pure-annotations-7.29.7.tgz
-Source15: https://registry.npmjs.org/@babel/preset-react/-/preset-react-7.29.7.tgz
-Source16: https://registry.npmjs.org/@babel/template/-/template-7.29.7.tgz
-Source17: https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.8.tgz
-Source18: https://registry.npmjs.org/@babel/types/-/types-7.29.8.tgz
+Source0: https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.17.tgz
+Source1: https://registry.npmjs.org/@babel/generator/-/generator-7.29.17.tgz
+Source2: https://registry.npmjs.org/@babel/helper-annotate-as-pure/-/helper-annotate-as-pure-7.29.17.tgz
+Source3: https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.29.17.tgz
+Source4: https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.29.17.tgz
+Source5: https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.17.tgz
+Source6: https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.17.tgz
+Source7: https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz
+Source8: https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.17.tgz
+Source9: https://registry.npmjs.org/@babel/parser/-/parser-7.29.17.tgz
+Source10: https://registry.npmjs.org/@babel/plugin-syntax-jsx/-/plugin-syntax-jsx-7.29.17.tgz
+Source11: https://registry.npmjs.org/@babel/plugin-transform-react-display-name/-/plugin-transform-react-display-name-7.29.17.tgz
+Source12: https://registry.npmjs.org/@babel/plugin-transform-react-jsx/-/plugin-transform-react-jsx-7.29.17.tgz
+Source13: https://registry.npmjs.org/@babel/plugin-transform-react-jsx-development/-/plugin-transform-react-jsx-development-7.29.17.tgz
+Source14: https://registry.npmjs.org/@babel/plugin-transform-react-pure-annotations/-/plugin-transform-react-pure-annotations-7.29.17.tgz
+Source15: https://registry.npmjs.org/@babel/preset-react/-/preset-react-7.29.17.tgz
+Source16: https://registry.npmjs.org/@babel/template/-/template-7.29.17.tgz
+Source17: https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.17.tgz
+Source18: https://registry.npmjs.org/@babel/types/-/types-7.29.17.tgz
 Source19: https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz
-Source20: https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz
-Source21: https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz
+Source20: https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz
+Source21: https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz
 Source22: https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz
 Source23: https://registry.npmjs.org/debug/-/debug-4.4.3.tgz
 Source24: https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz
@@ -47,28 +47,28 @@ BuildArch: noarch
 ExclusiveArch: %{nodejs_arches} noarch
 
 Provides: npm(%{npm_name}) = %{version}
-Provides: bundled(npm(@babel/code-frame)) = 7.29.7
-Provides: bundled(npm(@babel/generator)) = 7.29.8
-Provides: bundled(npm(@babel/helper-annotate-as-pure)) = 7.29.7
-Provides: bundled(npm(@babel/helper-globals)) = 7.29.7
-Provides: bundled(npm(@babel/helper-module-imports)) = 7.29.7
-Provides: bundled(npm(@babel/helper-plugin-utils)) = 7.29.7
-Provides: bundled(npm(@babel/helper-string-parser)) = 7.29.7
-Provides: bundled(npm(@babel/helper-validator-identifier)) = 7.29.7
-Provides: bundled(npm(@babel/helper-validator-option)) = 7.29.7
-Provides: bundled(npm(@babel/parser)) = 7.29.8
-Provides: bundled(npm(@babel/plugin-syntax-jsx)) = 7.29.7
-Provides: bundled(npm(@babel/plugin-transform-react-display-name)) = 7.29.7
-Provides: bundled(npm(@babel/plugin-transform-react-jsx)) = 7.29.7
-Provides: bundled(npm(@babel/plugin-transform-react-jsx-development)) = 7.29.7
-Provides: bundled(npm(@babel/plugin-transform-react-pure-annotations)) = 7.29.7
-Provides: bundled(npm(@babel/preset-react)) = 7.29.7
-Provides: bundled(npm(@babel/template)) = 7.29.7
-Provides: bundled(npm(@babel/traverse)) = 7.29.8
-Provides: bundled(npm(@babel/types)) = 7.29.8
+Provides: bundled(npm(@babel/code-frame)) = 7.29.17
+Provides: bundled(npm(@babel/generator)) = 7.29.17
+Provides: bundled(npm(@babel/helper-annotate-as-pure)) = 7.29.17
+Provides: bundled(npm(@babel/helper-globals)) = 7.29.17
+Provides: bundled(npm(@babel/helper-module-imports)) = 7.29.17
+Provides: bundled(npm(@babel/helper-plugin-utils)) = 7.29.17
+Provides: bundled(npm(@babel/helper-string-parser)) = 7.29.17
+Provides: bundled(npm(@babel/helper-validator-identifier)) = 7.29.17
+Provides: bundled(npm(@babel/helper-validator-option)) = 7.29.17
+Provides: bundled(npm(@babel/parser)) = 7.29.17
+Provides: bundled(npm(@babel/plugin-syntax-jsx)) = 7.29.17
+Provides: bundled(npm(@babel/plugin-transform-react-display-name)) = 7.29.17
+Provides: bundled(npm(@babel/plugin-transform-react-jsx)) = 7.29.17
+Provides: bundled(npm(@babel/plugin-transform-react-jsx-development)) = 7.29.17
+Provides: bundled(npm(@babel/plugin-transform-react-pure-annotations)) = 7.29.17
+Provides: bundled(npm(@babel/preset-react)) = 7.29.17
+Provides: bundled(npm(@babel/template)) = 7.29.17
+Provides: bundled(npm(@babel/traverse)) = 7.29.17
+Provides: bundled(npm(@babel/types)) = 7.29.17
 Provides: bundled(npm(@jridgewell/gen-mapping)) = 0.3.13
-Provides: bundled(npm(@jridgewell/resolve-uri)) = 3.1.2
-Provides: bundled(npm(@jridgewell/sourcemap-codec)) = 1.5.5
+Provides: bundled(npm(@jridgewell/resolve-uri)) = 3.1.3
+Provides: bundled(npm(@jridgewell/sourcemap-codec)) = 1.6.0
 Provides: bundled(npm(@jridgewell/trace-mapping)) = 0.3.31
 Provides: bundled(npm(debug)) = 4.4.3
 Provides: bundled(npm(js-tokens)) = 4.0.0
@@ -134,6 +134,9 @@ rm -rf %{buildroot} %{npm_cache_dir}
 %doc node_modules/%{npm_name}/README.md
 
 %changelog
+* Sun Dec 06 2026 Foreman Packaging Automation <packaging@theforeman.org> 7.29.17-1
+- Update to 7.29.17
+
 * Thu Aug 06 2026 MariaAga <mariaaga@redhat.com> 7.29.7-1
 - Add nodejs-babel-preset-react generated by npm2rpm using the bundle strategy
 
