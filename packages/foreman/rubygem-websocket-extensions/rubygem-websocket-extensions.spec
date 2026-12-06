@@ -2,7 +2,7 @@
 %global gem_name websocket-extensions
 
 Name: rubygem-%{gem_name}
-Version: 0.2.0
+Version: 0.3.0
 Release: 1%{?dist}
 Summary: Generic extension manager for WebSocket connections
 License: Apache-2.0
@@ -57,6 +57,9 @@ cp -a .%{gem_dir}/* \
 %doc %{gem_instdir}/README.md
 
 %changelog
+* Sun Dec  6 04:15:25 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.3.0-1
+- Update to 0.3.0
+
 * Sun Nov 22 04:15:25 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.2.0-1
 - Update to 0.2.0
 
