@@ -2,7 +2,7 @@
 %global gem_name crass
 
 Name: rubygem-%{gem_name}
-Version: 1.0.8
+Version: 1.0.9
 Release: 1%{?dist}
 Summary: CSS parser based on the CSS Syntax Level 3 spec
 License: MIT
@@ -64,6 +64,9 @@ cp -a .%{gem_dir}/* \
 %exclude %{gem_instdir}/crass.gemspec
 
 %changelog
+* Sun Dec  6 04:15:02 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.0.9-1
+- Update to 1.0.9
+
 * Mon Oct 26 14:46:03 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.0.8-1
 - Update to 1.0.8
 
