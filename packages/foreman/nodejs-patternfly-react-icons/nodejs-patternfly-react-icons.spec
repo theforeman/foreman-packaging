@@ -1,8 +1,8 @@
 %global npm_name @patternfly/react-icons
 
 Name: nodejs-patternfly-react-icons
-Version: 5.4.2
-Release: 2%{?dist}
+Version: 6.7.0
+Release: 1%{?dist}
 Summary: PatternFly 4 Icons as React Components
 License: MIT
 URL: https://github.com/patternfly/patternfly-react#readme
@@ -12,6 +12,8 @@ BuildRequires: nodejs-packaging
 # https://issues.redhat.com/browse/RHEL-137712 is fixed in RHEL 10.3
 BuildRequires: /usr/bin/node
 %endif
+Requires: npm(tslib) >= 2.8.1
+Requires: npm(tslib) < 3.0.0
 BuildArch: noarch
 ExclusiveArch: %{nodejs_arches} noarch
 Provides: npm(%{npm_name}) = %{version}
@@ -38,6 +40,9 @@ cp -pfr src %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %doc README.md
 
 %changelog
+* Mon Dec 07 2026 tlabaj <tlabaj@gmail.com> 6.7.0-1
+- Update to 6.7.0
+
 * Thu Jul 30 2026 Zach Huntington-Meath <zhunting@redhat.com> 5.4.2-2
 - Update to 5.4.2
 
