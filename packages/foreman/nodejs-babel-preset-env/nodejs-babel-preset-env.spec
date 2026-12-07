@@ -176,7 +176,7 @@ Provides: bundled(npm(@babel/plugin-bugfix-safari-id-destructuring-collision-in-
 Provides: bundled(npm(@babel/plugin-bugfix-safari-rest-destructuring-rhs-array)) = 7.29.17
 Provides: bundled(npm(@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining)) = 7.29.17
 Provides: bundled(npm(@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly)) = 7.29.17
-Provides: bundled(npm(@babel/plugin-proposal-private-property-in-object)) = 7.21.0-placeholder-for-preset-env.2
+Provides: bundled(npm(@babel/plugin-proposal-private-property-in-object)) = 7.21.0~placeholder_for_preset_env.2
 Provides: bundled(npm(@babel/plugin-syntax-import-assertions)) = 7.29.17
 Provides: bundled(npm(@babel/plugin-syntax-import-attributes)) = 7.29.17
 Provides: bundled(npm(@babel/plugin-syntax-unicode-sets-regex)) = 7.18.6
@@ -232,7 +232,7 @@ Provides: bundled(npm(@babel/plugin-transform-unicode-property-regex)) = 7.29.17
 Provides: bundled(npm(@babel/plugin-transform-unicode-regex)) = 7.29.17
 Provides: bundled(npm(@babel/plugin-transform-unicode-sets-regex)) = 7.29.17
 Provides: bundled(npm(@babel/preset-env)) = 7.29.17
-Provides: bundled(npm(@babel/preset-modules)) = 0.1.6-no-external-plugins
+Provides: bundled(npm(@babel/preset-modules)) = 0.1.6~no_external_plugins
 Provides: bundled(npm(@babel/template)) = 7.29.17
 Provides: bundled(npm(@babel/traverse)) = 7.29.17
 Provides: bundled(npm(@babel/types)) = 7.29.17
