@@ -66,11 +66,13 @@ cp -a .%{gem_dir}/* \
 %license %{gem_instdir}/LICENCE.md
 %exclude %{gem_instdir}/Manifest.txt
 %{gem_libdir}
+%license %{gem_instdir}/licences
 %exclude %{gem_cache}
 %{gem_spec}
 
 %files doc
 %doc %{gem_docdir}
+%doc %{gem_instdir}/AI_POLICY.md
 %doc %{gem_instdir}/CONTRIBUTING.md
 %doc %{gem_instdir}/CONTRIBUTORS.md
 %doc %{gem_instdir}/CHANGELOG.md
