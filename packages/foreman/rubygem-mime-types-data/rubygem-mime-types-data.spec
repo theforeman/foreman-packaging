@@ -51,20 +51,19 @@ cp -a .%{gem_dir}/* \
 %dir %{gem_instdir}
 %doc %{gem_instdir}/CODE_OF_CONDUCT.md
 %license %{gem_instdir}/LICENCE.md
-%exclude %{gem_instdir}/.mise.toml
 %exclude %{gem_instdir}/Manifest.txt
 %{gem_instdir}/data
 %{gem_libdir}
+%license %{gem_instdir}/licences
 %exclude %{gem_cache}
 %{gem_spec}
 
 %files doc
 %doc %{gem_docdir}
+%doc %{gem_instdir}/AI_POLICY.md
 %doc %{gem_instdir}/CHANGELOG.md
 %doc %{gem_instdir}/CONTRIBUTING.md
 %doc %{gem_instdir}/CONTRIBUTORS.md
-%dir %{gem_instdir}/licences
-%doc %{gem_instdir}/licences/dco.txt
 %doc %{gem_instdir}/README.md
 %doc %{gem_instdir}/SECURITY.md
 %{gem_instdir}/Rakefile
