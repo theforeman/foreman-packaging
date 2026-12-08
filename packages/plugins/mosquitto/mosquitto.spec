@@ -1,9 +1,10 @@
 %global with_tests 0
 %bcond_with websockets
+%global mosquitto_make_opts WITH_WEBSOCKETS=%{?with_websockets:yes}%{!?with_websockets:no} WITH_SYSTEMD=yes WITH_SRV=yes WITH_EDITLINE=no WITH_SQLITE=no WITH_HTTP_API=no
 
 Name:           mosquitto
-Version:        2.0.19
-Release:        2%{?dist}
+Version:        2.1.4
+Release:        1%{?dist}
 Summary:        Open Source MQTT v5/v3.1.x Broker
 
 License:        EPL-2.0
@@ -44,6 +45,8 @@ like the Arduino.
 
 %package devel
 Requires:     %{name}%{?_isa} = %{version}-%{release}
+# mosquitto.h includes cjson/cJSON.h via mosquitto/libcommon_cjson.h
+Requires:     cjson-devel%{?_isa}
 Summary:      Development files for %{name}
 
 %description devel
@@ -53,8 +56,6 @@ Development headers and libraries for %{name}.
 %autosetup -p1
 # Set the install prefix to /usr
 sed -i "s|prefix?=/usr/local|prefix?=/usr|" config.mk
-# Don't strip binaries on install: rpmbuild will take care of it
-sed -i "s|(INSTALL) -s|(INSTALL)|g" lib/Makefile src/Makefile client/Makefile
 
 %build
 %if 0%{?rhel} == 7
@@ -62,14 +63,18 @@ export CFLAGS="%{optflags} -std=gnu99"
 %else
 export CFLAGS="%{optflags}"
 %endif
+export CXXFLAGS="%{optflags}"
 export LDFLAGS="%{optflags} %{__global_ldflags} -Wl,--as-needed"
-make all %{?_smp_mflags} WITH_WEBSOCKETS=%{?with_websockets:yes}%{!?with_websockets:no} WITH_SYSTEMD=yes WITH_SRV=yes
+make all %{?_smp_mflags} %{mosquitto_make_opts}
 
 %install
 %if "%{_lib}" == "lib64"
 export LIB_SUFFIX=64
 %endif
-%make_install
+export CFLAGS="%{optflags}"
+export CXXFLAGS="%{optflags}"
+export LDFLAGS="%{optflags} %{__global_ldflags} -Wl,--as-needed"
+%make_install %{mosquitto_make_opts}
 
 mkdir -p %{buildroot}%{_unitdir}
 install -p -m 0644 service/systemd/%{name}.service.notify %{buildroot}%{_unitdir}/%{name}.service
@@ -104,7 +109,10 @@ exit 0
 %{_bindir}/%{name}*
 %{_sbindir}/%{name}
 %{_libdir}/libmosquitto*.so.1
+%{_libdir}/mosquitto_acl_file.so
 %{_libdir}/mosquitto_dynamic_security.so
+%{_libdir}/mosquitto_password_file.so
+%{_libdir}/mosquitto_sparkplug_aware.so
 %dir %{_sysconfdir}/%{name}
 %config(noreplace) %{_sysconfdir}/%{name}/%{name}.conf
 %config %{_sysconfdir}/%{name}/*.example
@@ -113,6 +121,7 @@ exit 0
 %{_mandir}/man7/mqtt.7.*
 
 %files devel
+%{_includedir}/mosquitto/
 %{_includedir}/mosquitto*.h
 %{_includedir}/mqtt*.h
 %{_libdir}/libmosquitto*.so
@@ -120,6 +129,13 @@ exit 0
 %{_mandir}/man3/libmosquitto.3.*
 
 %changelog
+* Tue Dec 08 2026 Ondřej Gajdušek <ogajduse@redhat.com> - 2.1.4-1
+- Release mosquitto 2.1.4
+- Build without the new editline, sqlite and HTTP API features
+- Build libmosquittopp with the distribution compiler flags
+- The upstream systemd unit now runs the broker as User=mosquitto
+- Require cjson-devel in mosquitto-devel, the public headers need it
+
 * Fri Jul 31 2026 Zach Huntington-Meath <zhunting@redhat.com> - 2.0.19-2
 - Rebuild for EL10
 
