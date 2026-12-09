@@ -1,5 +1,5 @@
 Name: foreman-obsolete-packages
-Version: 1.22
+Version: 1.23
 Release: 1%{?dist}
 License: MIT
 Summary: A package to obsolete retired packages
@@ -12,6 +12,7 @@ Obsoletes: rubygem-bcrypt_pbkdf < 1.1.0-4
 Obsoletes: rubygem-bcrypt_pbkdf-doc < 1.1.0-4
 Obsoletes: rubygem-dalli < 2.7.6-4
 Obsoletes: rubygem-ed25519 < 1.2.4-4
+Obsoletes: rubygem-ed25519-doc < 1.2.4-4
 Obsoletes: rubygem-fog-google < 1.19.0-2
 Obsoletes: rubygem-foreman_column_view < 0.4.0-7
 Obsoletes: rubygem-foreman_hooks < 0.3.17-4
@@ -83,6 +84,9 @@ from the distribution for some reason.
 %files
 
 %changelog
+* Wed Dec 09 2026 Adam Ruzicka <aruzicka@redhat.com> - 1.23-1
+- Obsolete rubygem-ed25519 and rubygem-bcrypt_pbkdf, including docs
+
 * Fri Nov 06 2026 Lukas Zapletal <lzap+git@redhat.com> - 1.22-1
 - Obsolete rubygem-net-scp, rubygem-net-ssh, rubygem-net-ssh-gateway,
   rubygem-net-ssh-multi, and rubygem-hammer_cli_foreman_ssh, including docs
