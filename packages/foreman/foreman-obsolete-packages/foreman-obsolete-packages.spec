@@ -1,5 +1,5 @@
 Name: foreman-obsolete-packages
-Version: 1.22
+Version: 1.23
 Release: 1%{?dist}
 License: MIT
 Summary: A package to obsolete retired packages
@@ -13,6 +13,7 @@ Obsoletes: rubygem-fog-google < 1.19.0-2
 Obsoletes: rubygem-foreman_column_view < 0.4.0-7
 Obsoletes: rubygem-foreman_hooks < 0.3.17-4
 Obsoletes: rubygem-foreman_memcache < 0.1.1-6
+Obsoletes: rubygem-foreman_monitoring < 3.4.0-3
 Obsoletes: rubygem-foreman_setup < 8.0.1-3
 Obsoletes: rubygem-google-api-client < 0.33.2-3
 Obsoletes: rubygem-quantile < 0.2.0-6
@@ -40,6 +41,7 @@ Obsoletes: rubygem-net-ssh-multi-doc < 1.2.1-3
 Obsoletes: rubygem-hammer_cli_foreman_ssh < 0.0.3-4
 Obsoletes: rubygem-hammer_cli_foreman_ssh-doc < 0.0.3-4
 Obsoletes: rubygem-hammer_cli_foreman_virt_who_configure < 0.1.4
+Obsoletes: rubygem-smart_proxy_monitoring < 0.4.0-3
 Obsoletes: rubygem-stomp < 1.4.10-2
 Obsoletes: rubygem-stomp-doc < 1.4.10-2
 Obsoletes: rubygem-coffee-rails < 5.0.1
@@ -80,6 +82,9 @@ from the distribution for some reason.
 %files
 
 %changelog
+* Thu Dec 03 2026 Dirk Goetz <dirk.goetz@netways.de> - 1.23-1
+- Obsolete rubygem-foreman_monitoring and rubygem-smart_proxy_monitoring
+
 * Fri Nov 06 2026 Lukas Zapletal <lzap+git@redhat.com> - 1.22-1
 - Obsolete rubygem-net-scp, rubygem-net-ssh, rubygem-net-ssh-gateway,
   rubygem-net-ssh-multi, and rubygem-hammer_cli_foreman_ssh, including docs

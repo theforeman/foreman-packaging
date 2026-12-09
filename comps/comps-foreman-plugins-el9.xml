@@ -94,7 +94,6 @@
       <packagereq type="default">rubygem-foreman_host_extra_validator</packagereq>
       <packagereq type="default">rubygem-foreman_kubevirt</packagereq>
       <packagereq type="default">rubygem-foreman_leapp</packagereq>
-      <packagereq type="default">rubygem-foreman_monitoring</packagereq>
       <packagereq type="default">rubygem-foreman_netbox</packagereq>
       <packagereq type="default">rubygem-foreman_omaha</packagereq>
       <packagereq type="default">rubygem-foreman_openbolt</packagereq>
@@ -197,7 +196,6 @@
       <packagereq type="default">rubygem-smart_proxy_dns_route53</packagereq>
       <packagereq type="default">rubygem-smart_proxy_dynflow</packagereq>
       <packagereq type="default">rubygem-smart_proxy_hdm</packagereq>
-      <packagereq type="default">rubygem-smart_proxy_monitoring</packagereq>
       <packagereq type="default">rubygem-smart_proxy_omaha</packagereq>
       <packagereq type="default">rubygem-smart_proxy_openbolt</packagereq>
       <packagereq type="default">rubygem-smart_proxy_openscap</packagereq>
@@ -271,7 +269,6 @@
       <packagereq type="default">rubygem-foreman_host_extra_validator-doc</packagereq>
       <packagereq type="default">rubygem-foreman_kubevirt-doc</packagereq>
       <packagereq type="default">rubygem-foreman_leapp-doc</packagereq>
-      <packagereq type="default">rubygem-foreman_monitoring-doc</packagereq>
       <packagereq type="default">rubygem-foreman_netbox-doc</packagereq>
       <packagereq type="default">rubygem-foreman_omaha-doc</packagereq>
       <packagereq type="default">rubygem-foreman_openbolt-doc</packagereq>
@@ -373,7 +370,6 @@
       <packagereq type="default">rubygem-smart_proxy_dns_route53-doc</packagereq>
       <packagereq type="default">rubygem-smart_proxy_dynflow-doc</packagereq>
       <packagereq type="default">rubygem-smart_proxy_hdm-doc</packagereq>
-      <packagereq type="default">rubygem-smart_proxy_monitoring-doc</packagereq>
       <packagereq type="default">rubygem-smart_proxy_omaha-doc</packagereq>
       <packagereq type="default">rubygem-smart_proxy_openbolt-doc</packagereq>
       <packagereq type="default">rubygem-smart_proxy_openscap-doc</packagereq>
