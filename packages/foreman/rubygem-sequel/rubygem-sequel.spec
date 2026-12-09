@@ -2,7 +2,7 @@
 %global gem_name sequel
 
 Name: rubygem-%{gem_name}
-Version: 5.111.0
+Version: 5.111.1
 Release: 1%{?dist}
 Summary: The Database Toolkit for Ruby
 License: MIT
@@ -66,6 +66,9 @@ find %{buildroot}%{gem_instdir}/bin -type f | xargs chmod a+x
 %doc %{gem_docdir}
 
 %changelog
+* Wed Dec  9 08:53:30 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 5.111.1-1
+- Update to 5.111.1
+
 * Sun Dec  6 04:15:02 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 5.111.0-1
 - Update to 5.111.0
 
