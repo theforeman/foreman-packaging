@@ -1,10 +1,10 @@
 # template: foreman_plugin
 %global gem_name foreman_fog_proxmox
 %global plugin_name fog_proxmox
-%global foreman_min_version 3.15
+%global foreman_min_version 5.1
 
 Name: rubygem-%{gem_name}
-Version: 1.0.1
+Version: 1.1.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Foreman plugin that adds Proxmox VE compute resource using fog-proxmox
 License: GPLv3
@@ -29,8 +29,7 @@ Requires(postun): policycoreutils-python-utils
 
 # start package.json devDependencies BuildRequires
 BuildRequires: (npm(@babel/core) >= 7.29.7 with npm(@babel/core) < 8.0.0)
-BuildRequires: (npm(@babel/preset-env) >= 7.29.7 with npm(@babel/preset-env) < 7.30.0)
-BuildRequires: (npm(@babel/preset-react) >= 7.29.7 with npm(@babel/preset-react) < 7.30.0)
+BuildRequires: (npm(jquery) >= 3.7.1 with npm(jquery) < 3.8.0)
 # end package.json devDependencies BuildRequires
 
 # start package.json dependencies BuildRequires
@@ -105,6 +104,9 @@ fi
 %{foreman_plugin_log}
 
 %changelog
+* Wed Dec  9 08:53:28 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.1.0-1
+- Update to 1.1.0
+
 * Mon Nov  2 09:16:44 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.0.1-1
 - Update to 1.0.1
 
