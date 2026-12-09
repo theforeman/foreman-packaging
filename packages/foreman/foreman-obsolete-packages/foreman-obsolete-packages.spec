@@ -9,6 +9,7 @@ BuildArch: noarch
 Obsoletes: nodejs-react-debounce-input < 3.3.0-3
 Obsoletes: nodejs-rc-input-number < 6.2.0-2
 Obsoletes: rubygem-dalli < 2.7.6-4
+Obsoletes: rubygem-ed25519 < 1.2.4-4
 Obsoletes: rubygem-fog-google < 1.19.0-2
 Obsoletes: rubygem-foreman_column_view < 0.4.0-7
 Obsoletes: rubygem-foreman_hooks < 0.3.17-4
