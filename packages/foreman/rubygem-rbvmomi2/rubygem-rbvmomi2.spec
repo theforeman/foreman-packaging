@@ -2,7 +2,7 @@
 %global gem_name rbvmomi2
 
 Name: rubygem-%{gem_name}
-Version: 3.11.0
+Version: 3.11.1
 Release: 1%{?dist}
 Summary: Ruby interface to the VMware vSphere API
 License: MIT
@@ -67,6 +67,9 @@ find %{buildroot}%{gem_instdir}/exe -type f | xargs chmod a+x
 %doc %{gem_instdir}/README.md
 
 %changelog
+* Wed Dec  9 08:53:28 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.11.1-1
+- Update to 3.11.1
+
 * Wed Oct 14 19:59:50 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.11.0-1
 - Update to 3.11.0
 
