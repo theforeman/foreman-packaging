@@ -2,8 +2,8 @@
 %global gem_name mime-types
 
 Name: rubygem-%{gem_name}
-Version: 3.7.0
-Release: 2%{?dist}
+Version: 3.7.1
+Release: 1%{?dist}
 Summary: The mime-types library provides a library and registry for information about MIME content type definitions
 License: MIT
 URL: https://github.com/mime-types/ruby-mime-types/
@@ -80,6 +80,9 @@ cp -a .%{gem_dir}/* \
 %{gem_instdir}/test
 
 %changelog
+* Wed Dec  9 08:53:27 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.7.1-1
+- Update to 3.7.1
+
 * Mon Jul 27 2026 Zach Huntington-Meath <zhunting@redhat.com> - 3.7.0-2
 - rebuilt
 
