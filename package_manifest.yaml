@@ -767,7 +767,6 @@ ruby_plugin_packages:
     rubygem-azure_mgmt_resources: {}
     rubygem-azure_mgmt_storage: {}
     rubygem-azure_mgmt_subscriptions: {}
-    rubygem-bcrypt_pbkdf: {}
     rubygem-chunky_png: {}
     rubygem-dry-configurable: {}
     rubygem-dry-container: {}
