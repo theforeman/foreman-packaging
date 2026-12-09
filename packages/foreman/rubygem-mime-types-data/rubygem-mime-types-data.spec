@@ -2,7 +2,7 @@
 %global gem_name mime-types-data
 
 Name: rubygem-%{gem_name}
-Version: 3.2026.1103
+Version: 3.2026.1202
 Release: 1%{?dist}
 Summary: mime-types-data provides a registry for information about MIME media type definitions
 License: MIT
@@ -51,25 +51,27 @@ cp -a .%{gem_dir}/* \
 %dir %{gem_instdir}
 %doc %{gem_instdir}/CODE_OF_CONDUCT.md
 %license %{gem_instdir}/LICENCE.md
-%exclude %{gem_instdir}/.mise.toml
 %exclude %{gem_instdir}/Manifest.txt
 %{gem_instdir}/data
 %{gem_libdir}
+%license %{gem_instdir}/licences
 %exclude %{gem_cache}
 %{gem_spec}
 
 %files doc
 %doc %{gem_docdir}
+%doc %{gem_instdir}/AI_POLICY.md
 %doc %{gem_instdir}/CHANGELOG.md
 %doc %{gem_instdir}/CONTRIBUTING.md
 %doc %{gem_instdir}/CONTRIBUTORS.md
-%dir %{gem_instdir}/licences
-%doc %{gem_instdir}/licences/dco.txt
 %doc %{gem_instdir}/README.md
 %doc %{gem_instdir}/SECURITY.md
 %{gem_instdir}/Rakefile
 
 %changelog
+* Wed Dec  9 08:53:29 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.2026.1202-1
+- Update to 3.2026.1202
+
 * Sun Nov  8 04:14:46 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.2026.1103-1
 - Update to 3.2026.1103
 
