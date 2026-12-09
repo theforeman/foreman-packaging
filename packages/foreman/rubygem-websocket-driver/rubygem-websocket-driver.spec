@@ -3,7 +3,7 @@
 %global gem_require_name websocket/driver
 
 Name: rubygem-%{gem_name}
-Version: 0.9.0
+Version: 0.9.2
 Release: 1%{?dist}
 Summary: WebSocket protocol handler with pluggable I/O
 License: Apache-2.0
@@ -84,6 +84,9 @@ rm -rf gem_ext_test
 %doc %{gem_instdir}/README.md
 
 %changelog
+* Wed Dec  9 08:53:31 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.9.2-1
+- Update to 0.9.2
+
 * Sun Nov 22 04:15:32 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.9.0-1
 - Update to 0.9.0
 
