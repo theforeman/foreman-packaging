@@ -2,8 +2,8 @@
 %global gem_name globalid
 
 Name: rubygem-%{gem_name}
-Version: 1.4.0
-Release: 2%{?dist}
+Version: 1.5.0
+Release: 1%{?dist}
 Summary: Refer to any model with a URI: gid://app/class/id
 License: MIT
 URL: https://www.rubyonrails.org
@@ -56,6 +56,9 @@ cp -a .%{gem_dir}/* \
 %doc %{gem_instdir}/README.md
 
 %changelog
+* Wed Dec  9 08:53:30 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.5.0-1
+- Update to 1.5.0
+
 * Mon Jul 27 2026 Zach Huntington-Meath <zhunting@redhat.com> - 1.4.0-2
 - Rebuild for EL10
 
