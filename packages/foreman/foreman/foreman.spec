@@ -6,7 +6,7 @@
 %global dynflow_sidekiq_service_name dynflow-sidekiq@
 %global rake /usr/bin/rake
 
-%global release 2
+%global release 3
 %global prereleasesource develop
 %global prerelease %{?prereleasesource}
 
@@ -240,14 +240,14 @@ Requires: (npm(webpack-stats-plugin) >= 1.0.3 with npm(webpack-stats-plugin) < 2
 Requires: (npm(@apollo/client) >= 3.3.7 with npm(@apollo/client) < 4.0.0)
 Requires: (npm(@module-federation/utilities) >= 1.7.0 with npm(@module-federation/utilities) < 2.0.0)
 Requires: npm(@novnc/novnc) = 1.3.0
-Requires: (npm(@patternfly/patternfly) >= 5.4.2 with npm(@patternfly/patternfly) < 6.0.0)
-Requires: (npm(@patternfly/react-charts) >= 7.4.5 with npm(@patternfly/react-charts) < 7.5.0)
-Requires: (npm(@patternfly/react-core) >= 5.4.8 with npm(@patternfly/react-core) < 6.0.0)
-Requires: (npm(@patternfly/react-icons) >= 5.4.2 with npm(@patternfly/react-icons) < 6.0.0)
-Requires: (npm(@patternfly/react-styles) >= 5.4.1 with npm(@patternfly/react-styles) < 6.0.0)
-Requires: (npm(@patternfly/react-table) >= 5.4.8 with npm(@patternfly/react-table) < 6.0.0)
-Requires: (npm(@patternfly/react-templates) >= 1.1.8 with npm(@patternfly/react-templates) < 2.0.0)
-Requires: (npm(@patternfly/react-tokens) >= 5.4.1 with npm(@patternfly/react-tokens) < 6.0.0)
+Requires: (npm(@patternfly/patternfly) >= 6.7.0 with npm(@patternfly/patternfly) < 7.0.0)
+Requires: (npm(@patternfly/react-charts) >= 8.7.0 with npm(@patternfly/react-charts) < 9.0.0)
+Requires: (npm(@patternfly/react-core) >= 6.7.0 with npm(@patternfly/react-core) < 7.0.0)
+Requires: (npm(@patternfly/react-icons) >= 6.7.0 with npm(@patternfly/react-icons) < 7.0.0)
+Requires: (npm(@patternfly/react-styles) >= 6.7.0 with npm(@patternfly/react-styles) < 7.0.0)
+Requires: (npm(@patternfly/react-table) >= 6.7.0 with npm(@patternfly/react-table) < 7.0.0)
+Requires: (npm(@patternfly/react-templates) >= 6.7.0 with npm(@patternfly/react-templates) < 7.0.0)
+Requires: (npm(@patternfly/react-tokens) >= 6.7.0 with npm(@patternfly/react-tokens) < 7.0.0)
 Requires: (npm(@reduxjs/toolkit) >= 1.6.0 with npm(@reduxjs/toolkit) < 2.0.0)
 Requires: (npm(@scalprum/core) >= 0.8.1 with npm(@scalprum/core) < 1.0.0)
 Requires: (npm(@scalprum/react-core) >= 0.9.3 with npm(@scalprum/react-core) < 1.0.0)
@@ -313,6 +313,7 @@ Requires: (npm(unidiff) >= 1.0.0 with npm(unidiff) < 2.0.0)
 Requires: (npm(unleash-proxy-client) >= 3.7.6 with npm(unleash-proxy-client) < 4.0.0)
 Requires: (npm(urijs) >= 1.19.4 with npm(urijs) < 2.0.0)
 Requires: (npm(uuid) >= 3.3.2 with npm(uuid) < 4.0.0)
+Requires: (npm(victory) >= 38.1.1 with npm(victory) < 39.0.0)
 Requires: (npm(yup) >= 0.29.3 with npm(yup) < 1.0.0)
 # end package.json dependencies Requires
 
@@ -857,6 +858,9 @@ exit 0
 %endif
 
 %changelog
+* Mon Dec 07 2026 tlabaj <tlabaj@gmail.com> - 5.2.0-0.3.develop
+- Require PatternFly 6 npm packages and victory
+
 * Wed Nov 18 2026 Lukas Jezek <lukas-jezek@seznam.cz> - 5.2.0-0.2.develop
 - Require React 18.3.1
 
