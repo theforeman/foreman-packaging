@@ -1,3 +1,9 @@
+ruby-foreman-openbolt (1.5.0-1) stable; urgency=low
+
+  * 1.5.0 released
+
+ -- Foreman Packaging Automation <packaging@theforeman.org>  Wed, 09 Dec 2026 08:53:09 +0000
+
 ruby-foreman-openbolt (1.4.0-1) stable; urgency=low
 
   * 1.4.0 released
