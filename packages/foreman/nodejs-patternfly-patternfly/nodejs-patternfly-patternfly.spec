@@ -1,9 +1,9 @@
 %global npm_name @patternfly/patternfly
 
 Name: nodejs-patternfly-patternfly
-Version: 5.4.2
-Release: 2%{?dist}
-Summary: Assets, source, tooling, and content for PatternFly 4
+Version: 6.7.0
+Release: 1%{?dist}
+Summary: Assets, source, tooling, and content for PatternFly
 License: MIT
 URL: https://github.com/patternfly/patternfly#readme
 Source0: https://registry.npmjs.org/@patternfly/patternfly/-/patternfly-%{version}.tgz
@@ -32,32 +32,19 @@ cp -pfr layouts %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr package.json %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-addons.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-addons.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-base-no-globals-theme-dark-unversioned.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-base-no-globals-theme-dark-unversioned.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-base-no-globals.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-base-no-globals.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-base-theme-dark-unversioned.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-base-theme-dark-unversioned.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-base.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-base.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-charts-theme-dark-unversioned.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-charts-theme-dark-unversioned.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-charts-theme-dark.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-charts-theme-dark.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-charts.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-charts.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-no-globals.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly-no-globals.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-theme-dark-unversioned.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-theme-dark-unversioned.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-theme-dark.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr patternfly-theme-dark.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly.min.css %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly.min.css.map %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr patternfly.scss %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr sass-utilities %{buildroot}%{nodejs_sitelib}/%{npm_name}
-cp -pfr themes %{buildroot}%{nodejs_sitelib}/%{npm_name}
 cp -pfr utilities %{buildroot}%{nodejs_sitelib}/%{npm_name}
 
 
@@ -68,6 +55,9 @@ cp -pfr utilities %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %doc docs
 
 %changelog
+* Mon Dec 07 2026 tlabaj <tlabaj@gmail.com> 6.7.0-1
+- Update to 6.7.0
+
 * Thu Jul 30 2026 Zach Huntington-Meath <zhunting@redhat.com> 5.4.2-2
 - Update to 5.4.2
 
