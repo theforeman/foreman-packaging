@@ -153,6 +153,7 @@
       <packagereq type="default">nodejs-urijs</packagereq>
       <packagereq type="default">nodejs-use-deep-compare-effect</packagereq>
       <packagereq type="default">nodejs-uuid</packagereq>
+      <packagereq type="default">nodejs-victory</packagereq>
       <packagereq type="default">nodejs-webcomponents-webcomponentsjs</packagereq>
       <packagereq type="default">nodejs-webpack</packagereq>
       <packagereq type="default">nodejs-webpack-cli</packagereq>

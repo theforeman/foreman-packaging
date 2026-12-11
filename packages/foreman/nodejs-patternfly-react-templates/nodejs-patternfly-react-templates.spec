@@ -1,8 +1,8 @@
 %global npm_name @patternfly/react-templates
 
 Name: nodejs-patternfly-react-templates
-Version: 1.1.16
-Release: 2%{?dist}
+Version: 6.7.0
+Release: 1%{?dist}
 Summary: This package provides wrapped component demos for ease of use
 License: MIT
 URL: https://github.com/patternfly/patternfly-react/tree/main/packages/react-templates#readme
@@ -12,15 +12,15 @@ BuildRequires: nodejs-packaging
 # https://issues.redhat.com/browse/RHEL-137712 is fixed in RHEL 10.3
 BuildRequires: /usr/bin/node
 %endif
-Requires: npm(@patternfly/react-core) >= 5.4.14
-Requires: npm(@patternfly/react-core) < 6.0.0
-Requires: npm(@patternfly/react-icons) >= 5.4.2
-Requires: npm(@patternfly/react-icons) < 6.0.0
-Requires: npm(@patternfly/react-styles) >= 5.4.1
-Requires: npm(@patternfly/react-styles) < 6.0.0
-Requires: npm(@patternfly/react-tokens) >= 5.4.1
-Requires: npm(@patternfly/react-tokens) < 6.0.0
-Requires: npm(tslib) >= 2.7.0
+Requires: npm(@patternfly/react-core) >= 6.7.0
+Requires: npm(@patternfly/react-core) < 7.0.0
+Requires: npm(@patternfly/react-icons) >= 6.7.0
+Requires: npm(@patternfly/react-icons) < 7.0.0
+Requires: npm(@patternfly/react-styles) >= 6.7.0
+Requires: npm(@patternfly/react-styles) < 7.0.0
+Requires: npm(@patternfly/react-tokens) >= 6.7.0
+Requires: npm(@patternfly/react-tokens) < 7.0.0
+Requires: npm(tslib) >= 2.8.1
 Requires: npm(tslib) < 3.0.0
 BuildArch: noarch
 ExclusiveArch: %{nodejs_arches} noarch
@@ -50,6 +50,9 @@ cp -pfr subpaths.config.json %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %doc README.md
 
 %changelog
+* Mon Dec 07 2026 tlabaj <tlabaj@gmail.com> 6.7.0-1
+- Update to 6.7.0
+
 * Thu Jul 30 2026 Zach Huntington-Meath <zhunting@redhat.com> 1.1.16-2
 - Update to 1.1.16
 

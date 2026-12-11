@@ -1,8 +1,8 @@
 %global npm_name @patternfly/react-tokens
 
 Name: nodejs-patternfly-react-tokens
-Version: 5.4.1
-Release: 2%{?dist}
+Version: 6.7.0
+Release: 1%{?dist}
 Summary: This library provides access to the design tokens of PatternFly 4 from JavaScript
 License: MIT
 URL: https://github.com/patternfly/patternfly-react#readme
@@ -37,6 +37,9 @@ cp -pfr tests %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %doc README.md
 
 %changelog
+* Mon Dec 07 2026 tlabaj <tlabaj@gmail.com> 6.7.0-1
+- Update to 6.7.0
+
 * Thu Jul 30 2026 Zach Huntington-Meath <zhunting@redhat.com> 5.4.1-2
 - Update to 5.4.1
 

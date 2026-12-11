@@ -1,8 +1,8 @@
 %global npm_name @patternfly/react-styles
 
 Name: nodejs-patternfly-react-styles
-Version: 5.4.1
-Release: 2%{?dist}
+Version: 6.7.0
+Release: 1%{?dist}
 Summary: CSS-in-JS class maps and utilities for PatternFly
 License: MIT
 URL: https://www.npmjs.com/package/@patternfly/react-styles
@@ -39,6 +39,9 @@ cp -pfr src %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %doc README.md
 
 %changelog
+* Mon Dec 07 2026 tlabaj <tlabaj@gmail.com> 6.7.0-1
+- Update to 6.7.0
+
 * Thu Jul 30 2026 Zach Huntington-Meath <zhunting@redhat.com> 5.4.1-2
 - Update to 5.4.1
 
