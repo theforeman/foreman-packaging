@@ -1,1 +1,1 @@
-gem 'foreman_openbolt', '1.4.0'
+gem 'foreman_openbolt', '1.5.0'
