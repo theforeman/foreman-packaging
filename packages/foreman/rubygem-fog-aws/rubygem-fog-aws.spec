@@ -2,7 +2,7 @@
 %global gem_name fog-aws
 
 Name: rubygem-%{gem_name}
-Version: 3.33.5
+Version: 3.33.6
 Release: 1%{?dist}
 Summary: Module for the 'fog' gem to support Amazon Web Services
 License: MIT
@@ -65,6 +65,9 @@ cp -a .%{gem_dir}/* \
 %exclude %{gem_instdir}/fog-aws.gemspec
 
 %changelog
+* Sun Dec 13 04:18:02 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.33.6-1
+- Update to 3.33.6
+
 * Mon Nov  2 09:16:25 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.33.5-1
 - Update to 3.33.5
 
