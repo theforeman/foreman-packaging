@@ -2,7 +2,7 @@
 %global gem_name xmlrpc
 
 Name: rubygem-%{gem_name}
-Version: 0.3.5
+Version: 0.3.6
 Release: 1%{?dist}
 Summary: XMLRPC is a lightweight protocol that enables remote procedure calls over HTTP
 License: Ruby and BSD-2-Clause
@@ -64,6 +64,9 @@ cp -a .%{gem_dir}/* \
 %exclude %{gem_instdir}/xmlrpc.gemspec
 
 %changelog
+* Sun Dec 13 04:18:03 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.3.6-1
+- Update to 0.3.6
+
 * Sun Nov 22 04:15:31 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.3.5-1
 - Update to 0.3.5
 
