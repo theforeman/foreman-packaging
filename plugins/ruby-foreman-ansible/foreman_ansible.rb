@@ -1,1 +1,1 @@
-gem 'foreman_ansible', '19.0.0'
+gem 'foreman_ansible', '20.0.0'
