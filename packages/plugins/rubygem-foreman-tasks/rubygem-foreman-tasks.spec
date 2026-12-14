@@ -1,10 +1,10 @@
 # template: foreman_plugin
 %global gem_name foreman-tasks
 %global plugin_name foreman-tasks
-%global foreman_min_version 5.1
+%global foreman_min_version 5.2
 
 Name: rubygem-%{gem_name}
-Version: 14.0.0
+Version: 15.0.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Foreman plugin for showing tasks information for resources and users
 License: GPLv3
@@ -154,6 +154,9 @@ type foreman-selinux-relabel >/dev/null 2>&1 && foreman-selinux-relabel 2>&1 >/d
 %{foreman_plugin_log}
 
 %changelog
+* Mon Dec 14 2026 Adam Lazik <alazik@redhat.com> - 15.0.0-1
+- Update to 15.0.0
+
 * Mon Nov 23 2026 Adam Lazik <alazik@redhat.com> - 14.0.0-1
 - Update to 14.0.0
 
