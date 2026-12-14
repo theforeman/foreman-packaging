@@ -2,8 +2,8 @@
 %bcond_with websockets
 
 Name:           mosquitto
-Version:        2.0.19
-Release:        2%{?dist}
+Version:        2.0.23
+Release:        1%{?dist}
 Summary:        Open Source MQTT v5/v3.1.x Broker
 
 License:        EPL-2.0
@@ -120,6 +120,10 @@ exit 0
 %{_mandir}/man3/libmosquitto.3.*
 
 %changelog
+* Mon Dec 14 2026 Ondřej Gajdušek <ogajduse@redhat.com> - 2.0.23-1
+- Release mosquitto 2.0.23
+- The upstream systemd unit now runs the broker as User=mosquitto
+
 * Fri Jul 31 2026 Zach Huntington-Meath <zhunting@redhat.com> - 2.0.19-2
 - Rebuild for EL10
 
