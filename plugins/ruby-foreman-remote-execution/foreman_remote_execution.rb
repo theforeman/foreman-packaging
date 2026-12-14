@@ -1,1 +1,1 @@
-gem 'foreman_remote_execution', '18.1.2'
+gem 'foreman_remote_execution', '19.0.0'
