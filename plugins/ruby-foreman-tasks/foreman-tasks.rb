@@ -1,1 +1,1 @@
-gem 'foreman-tasks', '14.0.0'
+gem 'foreman-tasks', '15.0.0'
