@@ -1,10 +1,10 @@
 # template: foreman_plugin
 %global gem_name foreman_ansible
 %global plugin_name ansible
-%global foreman_min_version 5.1
+%global foreman_min_version 5.2
 
 Name: rubygem-%{gem_name}
-Version: 19.0.0
+Version: 20.0.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Ansible integration with Foreman (theforeman.org)
 License: GPLv3
@@ -92,6 +92,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Mon Dec 14 19:37:49 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 20.0.0-1
+- Update to 20.0.0
+
 * Fri Nov 13 2026 Adam Ruzicka <aruzicka@redhat.com> - 19.0.0-1
 - Update to 19.0.0
 
