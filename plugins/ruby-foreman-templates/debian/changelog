@@ -1,3 +1,9 @@
+ruby-foreman-templates (13.0.0-1) stable; urgency=low
+
+  * 13.0.0 released
+
+ -- Foreman Packaging Automation <packaging@theforeman.org>  Mon, 14 Dec 2026 19:37:26 +0000
+
 ruby-foreman-templates (12.0.0-1) stable; urgency=low
 
   * 12.0.0 released

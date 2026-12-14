@@ -1,1 +1,1 @@
-gem 'foreman_templates', '12.0.0'
+gem 'foreman_templates', '13.0.0'
