@@ -1,1 +1,1 @@
-gem 'foreman_webhooks', '7.0.0'
+gem 'foreman_webhooks', '8.0.0'
