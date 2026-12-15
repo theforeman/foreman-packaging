@@ -4,7 +4,7 @@
 %global foreman_min_version 3.13
 
 Name: rubygem-%{gem_name}
-Version: 0.7.1
+Version: 0.8.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Run CVE scan on host and collect report
 License: GPLv3
@@ -20,7 +20,7 @@ Requires: ruby < 4
 BuildRequires: ruby >= 2.7
 BuildRequires: ruby < 4
 BuildRequires: rubygems-devel
-BuildRequires: (rubygem(foreman_remote_execution) >= 9.0 with rubygem(foreman_remote_execution) < 19)
+BuildRequires: rubygem(foreman_remote_execution) >= 9.0
 BuildArch: noarch
 Provides: foreman-plugin-%{plugin_name} = %{version}
 # end specfile generated dependencies
@@ -91,6 +91,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Tue Dec 15 13:00:36 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.8.0-1
+- Update to 0.8.0
+
 * Sun Oct  4 05:51:25 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.7.1-1
 - Update to 0.7.1
 
