@@ -1,10 +1,10 @@
 # template: foreman_plugin
 %global gem_name foreman_discovery
 %global plugin_name discovery
-%global foreman_min_version 3.15
+%global foreman_min_version 5.2
 
 Name: rubygem-%{gem_name}
-Version: 26.2.0
+Version: 27.0.0
 Release: 1%{?foremandist}%{?dist}
 Summary: MaaS Discovery Plugin for Foreman
 License: GPLv3
@@ -24,7 +24,6 @@ Provides: foreman-plugin-%{plugin_name} = %{version}
 
 # start package.json devDependencies BuildRequires
 BuildRequires: (npm(@babel/core) >= 7.7.0 with npm(@babel/core) < 8.0.0)
-BuildRequires: npm(@theforeman/builder) >= 0
 # end package.json devDependencies BuildRequires
 
 # start package.json dependencies BuildRequires
@@ -89,6 +88,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Tue Dec 15 17:40:56 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 27.0.0-1
+- Update to 27.0.0
+
 * Wed Sep 16 11:19:21 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 26.2.0-1
 - Update to 26.2.0
 
