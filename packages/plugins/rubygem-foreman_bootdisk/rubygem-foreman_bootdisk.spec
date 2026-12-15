@@ -1,10 +1,10 @@
 # template: foreman_plugin
 %global gem_name foreman_bootdisk
 %global plugin_name bootdisk
-%global foreman_min_version 3.15
+%global foreman_min_version 5.2
 
 Name: rubygem-%{gem_name}
-Version: 24.1.0
+Version: 25.0.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Create boot disks to provision hosts with Foreman
 License: GPLv3
@@ -33,7 +33,6 @@ Provides: foreman-plugin-%{plugin_name} = %{version}
 
 # start package.json devDependencies BuildRequires
 BuildRequires: (npm(@babel/core) >= 7.7.0 with npm(@babel/core) < 8.0.0)
-BuildRequires: npm(@theforeman/builder) >= 8.15.0
 BuildRequires: (npm(jed) >= 1.1.1 with npm(jed) < 2.0.0)
 # end package.json devDependencies BuildRequires
 
@@ -100,6 +99,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Tue Dec 15 17:38:09 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 25.0.0-1
+- Update to 25.0.0
+
 * Tue Oct 20 06:58:19 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 24.1.0-1
 - Update to 24.1.0
 
