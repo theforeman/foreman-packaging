@@ -4,7 +4,7 @@
 %global foreman_min_version 3.17.0
 
 Name: rubygem-%{gem_name}
-Version: 1.5.0
+Version: 1.6.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Foreman OpenBolt integration
 License: GPL-3.0-only
@@ -18,7 +18,7 @@ BuildRequires: foreman-plugin >= %{foreman_min_version}
 Requires: ruby >= 3.0
 BuildRequires: ruby >= 3.0
 BuildRequires: rubygems-devel
-BuildRequires: (rubygem(foreman-tasks) >= 11.0.0 with rubygem(foreman-tasks) < 15)
+BuildRequires: (rubygem(foreman-tasks) >= 11.0.0 with rubygem(foreman-tasks) < 16)
 BuildArch: noarch
 Provides: foreman-plugin-%{plugin_name} = %{version}
 # end specfile generated dependencies
@@ -92,6 +92,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Tue Dec 15 11:14:07 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.6.0-1
+- Update to 1.6.0
+
 * Sun Nov 29 04:15:53 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.5.0-1
 - Update to 1.5.0
 
