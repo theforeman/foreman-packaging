@@ -1,10 +1,10 @@
 # template: foreman_plugin
 %global gem_name foreman_openscap
 %global plugin_name openscap
-%global foreman_min_version 5.1
+%global foreman_min_version 5.2
 
 Name: rubygem-%{gem_name}
-Version: 14.0.0
+Version: 15.0.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Foreman plug-in for displaying OpenSCAP audit reports
 License: GPLv3
@@ -87,6 +87,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Tue Dec 15 06:57:30 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 15.0.0-1
+- Update to 15.0.0
+
 * Mon Nov 23 14:27:38 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 14.0.0-1
 - Update to 14.0.0
 
