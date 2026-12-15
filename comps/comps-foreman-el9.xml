@@ -39,6 +39,7 @@
       <packagereq type="default">foreman-telemetry</packagereq>
       <packagereq type="default">foreman-vmware</packagereq>
       <packagereq type="default">foremanctl</packagereq>
+      <packagereq type="default">foremanctl-forge</packagereq>
       <packagereq type="default">katello-certs-tools</packagereq>
       <packagereq type="default">libsass</packagereq>
       <packagereq type="default">libsass-devel</packagereq>
