@@ -1,1 +1,1 @@
-gem 'foreman_discovery', '26.2.0'
+gem 'foreman_discovery', '27.0.0'
