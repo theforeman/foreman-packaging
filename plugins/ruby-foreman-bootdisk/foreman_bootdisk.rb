@@ -1,1 +1,1 @@
-gem 'foreman_bootdisk', '24.1.0'
+gem 'foreman_bootdisk', '25.0.0'

@@ -1,3 +1,9 @@
+ruby-foreman-bootdisk (25.0.0-1) stable; urgency=low
+
+  * 25.0.0 released
+
+ -- Foreman Packaging Automation <packaging@theforeman.org>  Tue, 15 Dec 2026 17:37:17 +0000
+
 ruby-foreman-bootdisk (24.1.0-1) stable; urgency=low
 
   * 24.1.0 released
