@@ -1,3 +1,9 @@
+ruby-auth-sanitizer (0.2.6-1) stable; urgency=low
+
+  * 0.2.6 released
+
+ -- Foreman Packaging Automation <packaging@theforeman.org>  Wed, 16 Dec 2026 10:07:33 +0000
+
 ruby-auth-sanitizer (0.2.5-1) stable; urgency=low
 
   * 0.2.5 released
