@@ -1,10 +1,10 @@
 # template: foreman_plugin
 %global gem_name foreman_rh_cloud
 %global plugin_name rh_cloud
-%global foreman_min_version 5.1
+%global foreman_min_version 5.2
 
 Name: rubygem-%{gem_name}
-Version: 15.0.2
+Version: 15.1.0
 Release: 1%{?foremandist}%{?dist}
 Summary: Connects Foreman with Red Hat Cloud services
 License: GPLv3
@@ -97,6 +97,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Wed Dec 16 14:42:49 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 15.1.0-1
+- Update to 15.1.0
+
 * Wed Nov 18 14:05:23 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 15.0.2-1
 - Update to 15.0.2
 
