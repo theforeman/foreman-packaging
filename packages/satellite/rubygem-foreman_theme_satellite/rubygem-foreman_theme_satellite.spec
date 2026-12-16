@@ -1,12 +1,12 @@
 # template: foreman_plugin
 %global gem_name foreman_theme_satellite
 %global plugin_name theme_satellite
-%global foreman_min_version 3.15.0
+%global foreman_min_version 5.2
 
 %global downstream_build ("%{?dist}" == ".el8sat" || "%{?dist}" == ".el9sat" || "%{?dist}" == ".el10sat")
 
 Name: rubygem-%{gem_name}
-Version: 16.5.1
+Version: 17.0.0
 Release: 1%{?foremandist}%{?dist}
 Summary: This is a plugin that enables building a theme for Foreman
 License: GPLv3
@@ -104,6 +104,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Wed Dec 16 10:08:12 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 17.0.0-1
+- Update to 17.0.0
+
 * Thu Sep 24 18:47:20 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 16.5.1-1
 - Update to 16.5.1
 
