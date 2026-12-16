@@ -1,3 +1,9 @@
+ruby-snaky-hash (2.0.10-1) stable; urgency=low
+
+  * 2.0.10 released
+
+ -- Foreman Packaging Automation <packaging@theforeman.org>  Wed, 16 Dec 2026 10:07:33 +0000
+
 ruby-snaky-hash (2.0.9-1) stable; urgency=low
 
   * 2.0.9 released
