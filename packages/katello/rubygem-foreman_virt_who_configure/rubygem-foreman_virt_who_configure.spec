@@ -4,7 +4,7 @@
 %global foreman_min_version 3.13
 
 Name: rubygem-%{gem_name}
-Version: 5.0.2
+Version: 5.0.3
 Release: 1%{?foremandist}%{?dist}
 Summary: A plugin to make virt-who configuration easy
 License: GPLv3
@@ -78,6 +78,9 @@ cp -a .%{gem_dir}/* \
 %{foreman_plugin_log}
 
 %changelog
+* Wed Dec 16 10:07:53 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 5.0.3-1
+- Update to 5.0.3
+
 * Mon Nov 16 17:47:52 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 5.0.2-1
 - Update to 5.0.2
 
