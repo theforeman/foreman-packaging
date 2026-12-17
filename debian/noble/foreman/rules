@@ -38,6 +38,9 @@ build:
 	echo 'gem "i18n", "< 1.15.0"' >> bundler.d/debian.rb
 	/bin/rm -f bundler.d/test.rb bundler.d/development.rb
 	/bin/sed -i '2i  gem "puma-status"' bundler.d/service.rb
+	# net-ssh 8 needs openssl gem >= 3.2, which would be compiled on the target
+	# host and requires libssl-dev
+	/bin/sed -i "s/^gem 'net-ssh'$$/gem 'net-ssh', '< 8'/" Gemfile
 	$(BUNDLE) install
 	$(BUNDLE) package --no-install
 	/usr/bin/python3 script/filter-package-json.py
