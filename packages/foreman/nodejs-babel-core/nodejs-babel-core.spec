@@ -1,28 +1,28 @@
 %global npm_name @babel/core
 
 Name: nodejs-babel-core
-Version: 7.29.19
+Version: 7.29.20
 Release: 1%{?dist}
 Summary: Babel compiler core
 License: MIT
 Group: Development/Libraries
 URL: https://babel.dev/docs/en/next/babel-core
-Source0: https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.17.tgz
+Source0: https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.20.tgz
 Source1: https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.29.17.tgz
-Source2: https://registry.npmjs.org/@babel/core/-/core-7.29.19.tgz
-Source3: https://registry.npmjs.org/@babel/generator/-/generator-7.29.19.tgz
+Source2: https://registry.npmjs.org/@babel/core/-/core-7.29.20.tgz
+Source3: https://registry.npmjs.org/@babel/generator/-/generator-7.29.20.tgz
 Source4: https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.29.17.tgz
 Source5: https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.29.17.tgz
 Source6: https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.29.17.tgz
-Source7: https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.17.tgz
-Source8: https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.17.tgz
-Source9: https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz
+Source7: https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.20.tgz
+Source8: https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.20.tgz
+Source9: https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz
 Source10: https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.17.tgz
-Source11: https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.19.tgz
-Source12: https://registry.npmjs.org/@babel/parser/-/parser-7.29.19.tgz
+Source11: https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.20.tgz
+Source12: https://registry.npmjs.org/@babel/parser/-/parser-7.29.20.tgz
 Source13: https://registry.npmjs.org/@babel/template/-/template-7.29.17.tgz
-Source14: https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.18.tgz
-Source15: https://registry.npmjs.org/@babel/types/-/types-7.29.18.tgz
+Source14: https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.20.tgz
+Source15: https://registry.npmjs.org/@babel/types/-/types-7.29.20.tgz
 Source16: https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz
 Source17: https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz
 Source18: https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz
@@ -30,10 +30,10 @@ Source19: https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-cod
 Source20: https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz
 Source21: https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.11.44.tgz
 Source22: https://registry.npmjs.org/browserslist/-/browserslist-4.29.6.tgz
-Source23: https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001833.tgz
+Source23: https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001834.tgz
 Source24: https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz
 Source25: https://registry.npmjs.org/debug/-/debug-4.4.3.tgz
-Source26: https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.506.tgz
+Source26: https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.508.tgz
 Source27: https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz
 Source28: https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz
 Source29: https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz
@@ -58,22 +58,22 @@ BuildArch: noarch
 ExclusiveArch: %{nodejs_arches} noarch
 
 Provides: npm(%{npm_name}) = %{version}
-Provides: bundled(npm(@babel/code-frame)) = 7.29.17
+Provides: bundled(npm(@babel/code-frame)) = 7.29.20
 Provides: bundled(npm(@babel/compat-data)) = 7.29.17
-Provides: bundled(npm(@babel/core)) = 7.29.19
-Provides: bundled(npm(@babel/generator)) = 7.29.19
+Provides: bundled(npm(@babel/core)) = 7.29.20
+Provides: bundled(npm(@babel/generator)) = 7.29.20
 Provides: bundled(npm(@babel/helper-compilation-targets)) = 7.29.17
 Provides: bundled(npm(@babel/helper-globals)) = 7.29.17
 Provides: bundled(npm(@babel/helper-module-imports)) = 7.29.17
-Provides: bundled(npm(@babel/helper-module-transforms)) = 7.29.17
-Provides: bundled(npm(@babel/helper-string-parser)) = 7.29.17
-Provides: bundled(npm(@babel/helper-validator-identifier)) = 7.29.17
+Provides: bundled(npm(@babel/helper-module-transforms)) = 7.29.20
+Provides: bundled(npm(@babel/helper-string-parser)) = 7.29.20
+Provides: bundled(npm(@babel/helper-validator-identifier)) = 7.29.20
 Provides: bundled(npm(@babel/helper-validator-option)) = 7.29.17
-Provides: bundled(npm(@babel/helpers)) = 7.29.19
-Provides: bundled(npm(@babel/parser)) = 7.29.19
+Provides: bundled(npm(@babel/helpers)) = 7.29.20
+Provides: bundled(npm(@babel/parser)) = 7.29.20
 Provides: bundled(npm(@babel/template)) = 7.29.17
-Provides: bundled(npm(@babel/traverse)) = 7.29.18
-Provides: bundled(npm(@babel/types)) = 7.29.18
+Provides: bundled(npm(@babel/traverse)) = 7.29.20
+Provides: bundled(npm(@babel/types)) = 7.29.20
 Provides: bundled(npm(@jridgewell/gen-mapping)) = 0.3.13
 Provides: bundled(npm(@jridgewell/remapping)) = 2.3.5
 Provides: bundled(npm(@jridgewell/resolve-uri)) = 3.1.3
@@ -81,10 +81,10 @@ Provides: bundled(npm(@jridgewell/sourcemap-codec)) = 1.6.0
 Provides: bundled(npm(@jridgewell/trace-mapping)) = 0.3.31
 Provides: bundled(npm(baseline-browser-mapping)) = 2.11.44
 Provides: bundled(npm(browserslist)) = 4.29.6
-Provides: bundled(npm(caniuse-lite)) = 1.0.30001833
+Provides: bundled(npm(caniuse-lite)) = 1.0.30001834
 Provides: bundled(npm(convert-source-map)) = 2.0.0
 Provides: bundled(npm(debug)) = 4.4.3
-Provides: bundled(npm(electron-to-chromium)) = 1.5.506
+Provides: bundled(npm(electron-to-chromium)) = 1.5.508
 Provides: bundled(npm(escalade)) = 3.2.0
 Provides: bundled(npm(gensync)) = 1.0.0-beta.2
 Provides: bundled(npm(js-tokens)) = 4.0.0
@@ -157,6 +157,9 @@ rm -rf %{buildroot} %{npm_cache_dir}
 %doc node_modules/%{npm_name}/README.md
 
 %changelog
+* Wed Dec 16 2026 Foreman Packaging Automation <packaging@theforeman.org> 7.29.20-1
+- Update to 7.29.20
+
 * Sun Dec 13 2026 Foreman Packaging Automation <packaging@theforeman.org> 7.29.19-1
 - Update to 7.29.19
 
