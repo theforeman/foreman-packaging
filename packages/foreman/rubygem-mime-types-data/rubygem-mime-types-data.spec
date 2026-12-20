@@ -2,7 +2,7 @@
 %global gem_name mime-types-data
 
 Name: rubygem-%{gem_name}
-Version: 3.2026.1209
+Version: 3.2026.1216
 Release: 1%{?dist}
 Summary: mime-types-data provides a registry for information about MIME media type definitions
 License: MIT
@@ -69,6 +69,9 @@ cp -a .%{gem_dir}/* \
 %{gem_instdir}/Rakefile
 
 %changelog
+* Sun Dec 20 04:13:43 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.2026.1216-1
+- Update to 3.2026.1216
+
 * Sun Dec 13 04:18:03 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 3.2026.1209-1
 - Update to 3.2026.1209
 
