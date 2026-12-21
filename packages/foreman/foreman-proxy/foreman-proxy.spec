@@ -2,8 +2,6 @@
 %global confdir config
 
 %global release 1
-%global prereleasesource rc2
-%global prerelease %{?prereleasesource}
 
 Name:           foreman-proxy
 Version:        5.1.0
@@ -239,6 +237,9 @@ exit 0
 
 
 %changelog
+* Mon Dec 21 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.0-1
+- Release foreman-proxy 5.1.0
+
 * Wed Nov 25 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.0-0.1.rc2
 - Release foreman-proxy 5.1.0rc2
 
