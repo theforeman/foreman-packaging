@@ -1,6 +1,4 @@
 %global release 1
-%global prereleasesource rc2
-%global prerelease %{?prereleasesource}
 
 Name:       foreman-installer
 Epoch:      1
@@ -126,6 +124,9 @@ foreman-installer --scenario katello --migrations-only > /dev/null
 %{_sbindir}/foreman-proxy-certs-generate
 
 %changelog
+* Mon Dec 21 2026 Zach Huntington-Meath <zhunting@redhat.com> - 1:5.1.0-1
+- Release foreman-installer 5.1.0
+
 * Wed Nov 25 2026 Zach Huntington-Meath <zhunting@redhat.com> - 1:5.1.0-0.1.rc2
 - Release foreman-installer 5.1.0rc2
 

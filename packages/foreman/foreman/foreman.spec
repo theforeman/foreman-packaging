@@ -6,9 +6,7 @@
 %global dynflow_sidekiq_service_name dynflow-sidekiq@
 %global rake /usr/bin/rake
 
-%global release 6
-%global prereleasesource rc2
-%global prerelease %{?prereleasesource}
+%global release 1
 
 Name:    foreman
 Version: 5.1.0
@@ -857,6 +855,9 @@ exit 0
 %endif
 
 %changelog
+* Mon Dec 21 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.0-1
+- Release foreman 5.1.0
+
 * Wed Nov 25 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.0-0.6.rc2
 - Release foreman 5.1.0rc2
 
