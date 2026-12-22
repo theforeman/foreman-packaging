@@ -9,7 +9,7 @@
 %global release 1
 
 Name:    foreman
-Version: 5.1.0
+Version: 5.1.1
 Release: %{?prerelease:0.}%{release}%{?prerelease:.}%{?prerelease}%{?nightly}%{?dist}
 Summary: Systems Management web application
 
@@ -855,6 +855,9 @@ exit 0
 %endif
 
 %changelog
+* Tue Dec 22 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.1-1
+- Release foreman 5.1.1
+
 * Mon Dec 21 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.0-1
 - Release foreman 5.1.0
 

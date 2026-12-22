@@ -19,7 +19,7 @@
 %global release 1
 
 Name:     foreman-release
-Version:  5.1.0
+Version:  5.1.1
 Release:  %{?prerelease:0.}%{release}%{?prerelease:.}%{?prerelease}%{?dist}
 
 Summary:  Foreman repositories meta-package
@@ -82,6 +82,9 @@ install -Dpm0644 %{SOURCE2} %{buildroot}%{_sysconfdir}/pki/rpm-gpg/RPM-GPG-KEY-f
 %{_sysconfdir}/pki/rpm-gpg/RPM-GPG-KEY-foreman
 
 %changelog
+* Tue Dec 22 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.1-1
+- Release foreman-release 5.1.1
+
 * Mon Dec 21 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.0-1
 - Release foreman-release 5.1.0
 
