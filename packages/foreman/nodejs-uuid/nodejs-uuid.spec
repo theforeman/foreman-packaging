@@ -2,7 +2,7 @@
 
 Name: nodejs-uuid
 Version: 3.4.0
-Release: 3%{?dist}
+Release: 4%{?dist}
 Summary: RFC4122 (v1, v4, and v5) UUIDs
 License: MIT
 URL: https://github.com/uuidjs/uuid#readme
@@ -44,13 +44,16 @@ ln -sf %{nodejs_sitelib}/%{npm_name}/bin/uuid %{buildroot}%{_bindir}/uuid
 
 %files
 %{nodejs_sitelib}/%{npm_name}
-%{_bindir}/uuid
+%exclude %{_bindir}/uuid
 %license LICENSE.md
 %doc AUTHORS
 %doc CHANGELOG.md
 %doc README.md
 
 %changelog
+* Mon Dec 21 2026 Shim Shtein <sshtein@redhat.com> 3.4.0-4
+- Re-exclude uuid bin 
+
 * Thu Jul 30 2026 Zach Huntington-Meath <zhunting@redhat.com> 3.4.0-3
 - Update to 3.4.0
 
