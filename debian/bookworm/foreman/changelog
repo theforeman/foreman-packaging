@@ -1,3 +1,9 @@
+foreman (5.1.1-1) stable; urgency=low
+
+  * 5.1.1 released
+
+ -- Zach Huntington-Meath <zhunting@redhat.com>  Tue, 22 Dec 2026 13:16:42 -0500
+
 foreman (5.1.0-1) stable; urgency=low
 
   * 5.1.0 released
