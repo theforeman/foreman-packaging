@@ -5,17 +5,17 @@
 %global hammer_confdir %{_sysconfdir}/hammer
 
 Name: rubygem-%{gem_name}
-Version: 0.2.3
-Release: 2%{?foremandist}%{?dist}
+Version: 1.0.0
+Release: 1%{?foremandist}%{?dist}
 Summary: Foreman Webhooks plugin for Hammer CLI
 License: GPL-3.0-only
 URL: https://github.com/theforeman/hammer-cli-foreman-webhooks
 Source0: https://rubygems.org/gems/%{gem_name}-%{version}.gem
 
 # start specfile generated dependencies
-Requires: ruby >= 2.7
+Requires: ruby >= 3.0
 Requires: ruby < 4
-BuildRequires: ruby >= 2.7
+BuildRequires: ruby >= 3.0
 BuildRequires: ruby < 4
 BuildRequires: rubygems-devel
 BuildArch: noarch
@@ -70,6 +70,9 @@ install -m 0644 .%{gem_instdir}/config/%{plugin_name}.yml \
 %{gem_instdir}/test
 
 %changelog
+* Tue Dec 22 12:21:59 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.0.0-1
+- Update to 1.0.0
+
 * Wed Jul 29 2026 Zach Huntington-Meath <zhunting@redhat.com> - 0.2.3-2
 - Rebuild for EL10
 
