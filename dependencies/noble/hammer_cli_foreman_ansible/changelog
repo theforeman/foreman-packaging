@@ -1,3 +1,9 @@
+ruby-hammer-cli-foreman-ansible (1.0.1-1) stable; urgency=low
+
+  * 1.0.1 released
+
+ -- Foreman Packaging Automation <packaging@theforeman.org>  Tue, 22 Dec 2026 14:22:45 +0000
+
 ruby-hammer-cli-foreman-ansible (0.8.5-1) stable; urgency=low
 
   * 0.8.5 released
