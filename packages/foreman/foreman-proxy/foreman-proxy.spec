@@ -4,7 +4,7 @@
 %global release 1
 
 Name:           foreman-proxy
-Version:        5.1.0
+Version:        5.1.1
 Release:        %{?prerelease:0.}%{release}%{?prerelease:.}%{?prerelease}%{?nightly}%{?dist}
 Summary:        Restful Proxy for DNS, DHCP, TFTP, PuppetCA and Puppet
 
@@ -237,6 +237,9 @@ exit 0
 
 
 %changelog
+* Tue Dec 22 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.1-1
+- Release foreman-proxy 5.1.1
+
 * Mon Dec 21 2026 Zach Huntington-Meath <zhunting@redhat.com> - 5.1.0-1
 - Release foreman-proxy 5.1.0
 
