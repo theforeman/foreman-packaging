@@ -2,7 +2,7 @@
 %global gem_name snaky_hash
 
 Name: rubygem-%{gem_name}
-Version: 2.0.9
+Version: 2.0.11
 Release: 1%{?dist}
 Summary: A very snaky hash
 License: MIT
@@ -58,6 +58,9 @@ cp -a .%{gem_dir}/* \
 %doc %{gem_instdir}/README.md
 
 %changelog
+* Wed Dec 23 04:14:34 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 2.0.11-1
+- Update to 2.0.11
+
 * Mon Oct 26 14:54:10 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 2.0.9-1
 - Update to 2.0.9
 
