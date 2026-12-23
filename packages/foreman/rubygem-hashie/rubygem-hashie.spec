@@ -2,7 +2,7 @@
 %global gem_name hashie
 
 Name: rubygem-%{gem_name}
-Version: 5.2.0
+Version: 6.1.0
 Release: 1%{?dist}
 Summary: Your friendly neighborhood hash library
 License: MIT
@@ -67,6 +67,9 @@ cp -a .%{gem_dir}/* \
 %exclude %{gem_instdir}/hashie.gemspec
 
 %changelog
+* Wed Dec 23 04:14:38 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 6.1.0-1
+- Update to 6.1.0
+
 * Sun Oct 25 04:23:31 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 5.2.0-1
 - Update to 5.2.0
 
