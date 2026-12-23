@@ -1,3 +1,9 @@
+ruby-msgpack (1.8.8-1) stable; urgency=low
+
+  * 1.8.8 released
+
+ -- Foreman Packaging Automation <packaging@theforeman.org>  Wed, 23 Dec 2026 04:14:10 +0000
+
 ruby-msgpack (1.8.7-1) stable; urgency=low
 
   * 1.8.7 released
