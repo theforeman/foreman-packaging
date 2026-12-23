@@ -2,7 +2,7 @@
 %global gem_name version_gem
 
 Name: rubygem-%{gem_name}
-Version: 1.1.17
+Version: 1.1.19
 Release: 1%{?dist}
 Summary: Enhance your VERSION! Sugar for Version modules
 License: MIT
@@ -58,6 +58,9 @@ cp -a .%{gem_dir}/* \
 %doc %{gem_instdir}/README.md
 
 %changelog
+* Wed Dec 23 04:14:34 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.1.19-1
+- Update to 1.1.19
+
 * Mon Oct 26 14:53:41 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 1.1.17-1
 - Update to 1.1.17
 
