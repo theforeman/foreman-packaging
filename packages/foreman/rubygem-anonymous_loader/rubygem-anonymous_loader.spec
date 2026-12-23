@@ -2,7 +2,7 @@
 %global gem_name anonymous_loader
 
 Name: rubygem-%{gem_name}
-Version: 0.1.5
+Version: 0.1.7
 Release: 1%{?dist}
 Summary: Load Ruby source files inside anonymous namespaces
 License: MIT
@@ -60,6 +60,9 @@ cp -a .%{gem_dir}/* \
 %doc %{gem_instdir}/README.md
 
 %changelog
+* Wed Dec 23 04:14:31 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.1.7-1
+- Update to 0.1.7
+
 * Wed Oct 28 04:18:08 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.1.5-1
 - Update to 0.1.5
 
