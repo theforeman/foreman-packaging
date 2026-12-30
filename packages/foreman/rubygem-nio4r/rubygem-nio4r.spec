@@ -3,8 +3,8 @@
 %global gem_require_name nio
 
 Name: rubygem-%{gem_name}
-Version: 2.7.5
-Release: 2%{?dist}
+Version: 2.8.1
+Release: 1%{?dist}
 Summary: New IO for Ruby
 License: MIT
 URL: https://github.com/socketry/nio4r
@@ -79,6 +79,9 @@ rm -rf gem_ext_test
 %doc %{gem_instdir}/releases.md
 
 %changelog
+* Wed Dec 30 04:15:03 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 2.8.1-1
+- Update to 2.8.1
+
 * Mon Jul 27 2026 Zach Huntington-Meath <zhunting@redhat.com> - 2.7.5-2
 - rebuilt
 
