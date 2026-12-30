@@ -1,7 +1,7 @@
 %global npm_name graphql
 
 Name: nodejs-graphql
-Version: 15.11.0
+Version: 15.12.0
 Release: 1%{?dist}
 Summary: A Query Language and Runtime which can target any service
 License: MIT
@@ -58,6 +58,9 @@ cp -pfr version.mjs %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %doc README.md
 
 %changelog
+* Wed Dec 30 2026 Foreman Packaging Automation <packaging@theforeman.org> 15.12.0-1
+- Update to 15.12.0
+
 * Sun Nov 08 2026 Foreman Packaging Automation <packaging@theforeman.org> 15.11.0-1
 - Update to 15.11.0
 
