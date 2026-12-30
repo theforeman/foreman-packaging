@@ -2,7 +2,7 @@
 %global gem_name domain_name
 
 Name: rubygem-%{gem_name}
-Version: 0.7.20261117
+Version: 0.7.20261223
 Release: 1%{?dist}
 Summary: Domain Name manipulation library for Ruby
 License: BSD-2-Clause and BSD-3-Clause and MPL-2.0
@@ -68,6 +68,9 @@ cp -a .%{gem_dir}/* \
 %{gem_instdir}/test
 
 %changelog
+* Wed Dec 30 04:15:21 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.7.20261223-1
+- Update to 0.7.20261223
+
 * Sun Nov 22 04:15:33 UTC 2026 Foreman Packaging Automation <packaging@theforeman.org> - 0.7.20261117-1
 - Update to 0.7.20261117
 
